@@ -10,7 +10,7 @@ while the rest of the wiki page is generated from the release process.
 To use this module in your Terraform, use the below source value.
 ```hcl
 module "kind-cluster" {
-  source = "git::https://github.com/diskmanti/terraform-modules-monorepo.git?ref=kind-cluster/v1.1.0"
+  source = "git::https://github.com/diskmanti/terraform-modules-monorepo.git?ref=kind-cluster/v1.1.1"
   # also any inputs for the module (see below)
 }
 ```
@@ -21,11 +21,8 @@ module "kind-cluster" {
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | 1.7 |
-| <a name="requirement_helm"></a> [helm](#requirement\_helm) | >= 2.16.1 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | ~> 1.7 |
 | <a name="requirement_kind"></a> [kind](#requirement\_kind) | >= 0.6.0 |
-| <a name="requirement_kubectl"></a> [kubectl](#requirement\_kubectl) | ~> 1.18.0 |
-| <a name="requirement_kubernetes"></a> [kubernetes](#requirement\_kubernetes) | >= 2.35.0 |
 | <a name="requirement_null"></a> [null](#requirement\_null) | >= 3.2.3 |
 
 ## Providers
@@ -83,6 +80,12 @@ No modules.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## v1.1.1 (2024-12-23)
+* PR [#15](https://github.com/diskmanti/terraform-modules-monorepo/pull/15) - fix(provider): removed useless
+```
+improved provider declaration
+```
+
 ## v1.1.0 (2024-12-20)
 * PR [#13](https://github.com/diskmanti/terraform-modules-monorepo/pull/13) - feat(kind): new module
 ```
